@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="338" viewBox="0 0 560 338" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">
+<rect width="560" height="338" rx="8" fill="#e8eef5" stroke="#798389" stroke-opacity=".5"/>
+<rect y="0" width="560" height="30" rx="8" fill="#d8e8f2"/><rect y="20" width="560" height="10" fill="#d8e8f2"/>
+<text x="14" y="20" fill="#2a3033" font-size="13" font-weight="bold">constraint-mist-cyan</text>
+<text x="546" y="20" fill="#5a676f" font-size="12" text-anchor="end">bg #e8eef5 · light</text>
+<text x="18" y="54" xml:space="preserve"><tspan fill="#5a676f">#&#160;score&#160;a&#160;palette</tspan></text>
+<text x="18" y="77" xml:space="preserve"><tspan fill="#126366">def&#160;</tspan><tspan fill="#3c6d4c">score_theme</tspan><tspan fill="#2a3033">(</tspan><tspan fill="#213e59">palette</tspan><tspan fill="#2a3033">):</tspan></text>
+<rect x="0" y="85" width="560" height="22" fill="#d4e5ee"/>
+<text x="18" y="100" xml:space="preserve"><tspan fill="#126366">&#160;&#160;&#160;&#160;if&#160;</tspan><tspan fill="#2a3033">palette[</tspan><tspan fill="#5b577d">"keyword"</tspan><tspan fill="#2a3033">]</tspan><tspan fill="#2a3033">&#160;==&#160;</tspan><tspan fill="#5b577d">"flat"</tspan><tspan fill="#2a3033">:</tspan></text>
+<text x="18" y="123" xml:space="preserve"><tspan fill="#126366">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;return&#160;</tspan><tspan fill="#805c11">False</tspan></text>
+<text x="18" y="146" xml:space="preserve"><tspan fill="#2a3033">&#160;&#160;&#160;&#160;accent&#160;=&#160;</tspan><tspan fill="#426380">0.82</tspan></text>
+<text x="18" y="169" xml:space="preserve"><tspan fill="#2a3033">&#160;&#160;&#160;&#160;kind:&#160;</tspan><tspan fill="#295451">TokenClass</tspan><tspan fill="#2a3033">&#160;=&#160;</tspan><tspan fill="#213e59">PRIMARY</tspan></text>
+<text x="18" y="192" xml:space="preserve"><tspan fill="#126366">&#160;&#160;&#160;&#160;return&#160;</tspan><tspan fill="#3c6d4c">contrast</tspan><tspan fill="#2a3033">(palette,&#160;accent)</tspan></text>
+<text x="18" y="215" xml:space="preserve"><tspan fill="#942124">error:&#160;</tspan><tspan fill="#2a3033">flat&#160;palette&#160;&#160;</tspan><tspan fill="#15561d">ok:&#160;</tspan><tspan fill="#2a3033">contrast&#160;met</tspan></text>
+<rect x="0" y="230" width="560" height="24" fill="#afcbdb"/>
+<text x="14" y="247" fill="#2a3033" font-size="12">U:---  constraint-theme   Python   L3</text>
+<rect x="14.0" y="266" width="40.3" height="40" rx="4" fill="#e8eef5" stroke="#798389" stroke-opacity=".4"/>
+<text x="34.2" y="291" fill="#000000" font-size="7.5" text-anchor="middle">bg</text>
+<rect x="58.3" y="266" width="40.3" height="40" rx="4" fill="#c2dbe9" stroke="#798389" stroke-opacity=".4"/>
+<text x="78.5" y="291" fill="#000000" font-size="7.5" text-anchor="middle">bg-active</text>
+<rect x="102.7" y="266" width="40.3" height="40" rx="4" fill="#2a3033" stroke="#798389" stroke-opacity=".4"/>
+<text x="122.8" y="291" fill="#ffffff" font-size="7.5" text-anchor="middle">fg</text>
+<rect x="147.0" y="266" width="40.3" height="40" rx="4" fill="#126366" stroke="#798389" stroke-opacity=".4"/>
+<text x="167.2" y="291" fill="#ffffff" font-size="7.5" text-anchor="middle">keyword</text>
+<rect x="191.3" y="266" width="40.3" height="40" rx="4" fill="#3c6d4c" stroke="#798389" stroke-opacity=".4"/>
+<text x="211.5" y="291" fill="#ffffff" font-size="7.5" text-anchor="middle">function</text>
+<rect x="235.7" y="266" width="40.3" height="40" rx="4" fill="#5b577d" stroke="#798389" stroke-opacity=".4"/>
+<text x="255.8" y="291" fill="#ffffff" font-size="7.5" text-anchor="middle">string</text>
+<rect x="280.0" y="266" width="40.3" height="40" rx="4" fill="#295451" stroke="#798389" stroke-opacity=".4"/>
+<text x="300.2" y="291" fill="#ffffff" font-size="7.5" text-anchor="middle">type</text>
+<rect x="324.3" y="266" width="40.3" height="40" rx="4" fill="#213e59" stroke="#798389" stroke-opacity=".4"/>
+<text x="344.5" y="291" fill="#ffffff" font-size="7.5" text-anchor="middle">constant</text>
+<rect x="368.7" y="266" width="40.3" height="40" rx="4" fill="#426380" stroke="#798389" stroke-opacity=".4"/>
+<text x="388.8" y="291" fill="#ffffff" font-size="7.5" text-anchor="middle">number</text>
+<rect x="413.0" y="266" width="40.3" height="40" rx="4" fill="#942124" stroke="#798389" stroke-opacity=".4"/>
+<text x="433.2" y="291" fill="#ffffff" font-size="7.5" text-anchor="middle">error</text>
+<rect x="457.3" y="266" width="40.3" height="40" rx="4" fill="#805c11" stroke="#798389" stroke-opacity=".4"/>
+<text x="477.5" y="291" fill="#ffffff" font-size="7.5" text-anchor="middle">warning</text>
+<rect x="501.7" y="266" width="40.3" height="40" rx="4" fill="#15561d" stroke="#798389" stroke-opacity=".4"/>
+<text x="521.8" y="291" fill="#ffffff" font-size="7.5" text-anchor="middle">success</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="716" height="288" viewBox="0 0 716 288" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">
+<rect width="716" height="288" rx="8" fill="#14213d" stroke="#737b8c" stroke-opacity=".5"/>
+<text x="14" y="24" fill="#d1d9e8" font-weight="bold">Chrome 0 vs 100 on navy</text>
+<rect x="12" y="38" width="340" height="240" rx="6" fill="#14213d" stroke="#737b8c" stroke-opacity=".5"/>
+<text x="22" y="56" fill="#8f9aae" font-size="11">chrome 0</text>
+<text x="22" y="78" xml:space="preserve"><tspan fill="#8f9aae">#&#160;score&#160;a&#160;palette</tspan></text>
+<text x="22" y="99" xml:space="preserve"><tspan fill="#81b97d">def&#160;</tspan><tspan fill="#bab675">score_theme</tspan><tspan fill="#d1d9e8">(</tspan><tspan fill="#5b9b94">palette</tspan><tspan fill="#d1d9e8">):</tspan></text>
+<rect x="13" y="105" width="338" height="21" fill="#172541"/>
+<text x="22" y="120" xml:space="preserve"><tspan fill="#81b97d">&#160;&#160;&#160;&#160;if&#160;</tspan><tspan fill="#d1d9e8">palette[</tspan><tspan fill="#7abacd">"keyword"</tspan><tspan fill="#d1d9e8">]</tspan><tspan fill="#d1d9e8">&#160;==&#160;</tspan><tspan fill="#7abacd">"flat"</tspan><tspan fill="#d1d9e8">:</tspan></text>
+<text x="22" y="141" xml:space="preserve"><tspan fill="#81b97d">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;return&#160;</tspan><tspan fill="#dead55">False</tspan></text>
+<rect x="52.0" y="147" width="101.5" height="19" fill="#1b2845"/>
+<text x="22" y="162" xml:space="preserve"><tspan fill="#d1d9e8">&#160;&#160;&#160;&#160;accent&#160;=&#160;</tspan><tspan fill="#7dc0b8">0.82</tspan></text>
+<text x="22" y="183" xml:space="preserve"><tspan fill="#d1d9e8">&#160;&#160;&#160;&#160;kind:&#160;</tspan><tspan fill="#8ba482">TokenClass</tspan><tspan fill="#d1d9e8">&#160;=&#160;</tspan><tspan fill="#5b9b94">PRIMARY</tspan></text>
+<text x="22" y="204" xml:space="preserve"><tspan fill="#81b97d">&#160;&#160;&#160;&#160;return&#160;</tspan><tspan fill="#bab675">contrast</tspan><tspan fill="#d1d9e8">(palette,&#160;accent)</tspan></text>
+<text x="22" y="225" xml:space="preserve"><tspan fill="#f27972">error:&#160;</tspan><tspan fill="#d1d9e8">flat&#160;palette&#160;&#160;</tspan><tspan fill="#6aa96c">ok:&#160;</tspan><tspan fill="#d1d9e8">contrast&#160;met</tspan></text>
+<rect x="13" y="238" width="338" height="24" fill="#1f2e4e"/>
+<text x="22" y="254" fill="#d1d9e8" font-size="11">U:---  constraint-theme   Python</text>
+<rect x="364" y="38" width="340" height="240" rx="6" fill="#14213d" stroke="#737b8c" stroke-opacity=".5"/>
+<text x="374" y="56" fill="#8f9aae" font-size="11">chrome 100</text>
+<text x="374" y="78" xml:space="preserve"><tspan fill="#8f9aae">#&#160;score&#160;a&#160;palette</tspan></text>
+<text x="374" y="99" xml:space="preserve"><tspan fill="#81b97d">def&#160;</tspan><tspan fill="#bab675">score_theme</tspan><tspan fill="#d1d9e8">(</tspan><tspan fill="#5b9b94">palette</tspan><tspan fill="#d1d9e8">):</tspan></text>
+<rect x="365" y="105" width="338" height="21" fill="#043c3a"/>
+<text x="374" y="120" xml:space="preserve"><tspan fill="#81b97d">&#160;&#160;&#160;&#160;if&#160;</tspan><tspan fill="#d1d9e8">palette[</tspan><tspan fill="#7abacd">"keyword"</tspan><tspan fill="#d1d9e8">]</tspan><tspan fill="#d1d9e8">&#160;==&#160;</tspan><tspan fill="#7abacd">"flat"</tspan><tspan fill="#d1d9e8">:</tspan></text>
+<text x="374" y="141" xml:space="preserve"><tspan fill="#81b97d">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;return&#160;</tspan><tspan fill="#dead55">False</tspan></text>
+<rect x="404.0" y="147" width="101.5" height="19" fill="#0d504e"/>
+<text x="374" y="162" xml:space="preserve"><tspan fill="#d1d9e8">&#160;&#160;&#160;&#160;accent&#160;=&#160;</tspan><tspan fill="#7dc0b8">0.82</tspan></text>
+<text x="374" y="183" xml:space="preserve"><tspan fill="#d1d9e8">&#160;&#160;&#160;&#160;kind:&#160;</tspan><tspan fill="#8ba482">TokenClass</tspan><tspan fill="#d1d9e8">&#160;=&#160;</tspan><tspan fill="#5b9b94">PRIMARY</tspan></text>
+<text x="374" y="204" xml:space="preserve"><tspan fill="#81b97d">&#160;&#160;&#160;&#160;return&#160;</tspan><tspan fill="#bab675">contrast</tspan><tspan fill="#d1d9e8">(palette,&#160;accent)</tspan></text>
+<text x="374" y="225" xml:space="preserve"><tspan fill="#f27972">error:&#160;</tspan><tspan fill="#d1d9e8">flat&#160;palette&#160;&#160;</tspan><tspan fill="#6aa96c">ok:&#160;</tspan><tspan fill="#d1d9e8">contrast&#160;met</tspan></text>
+<rect x="365" y="238" width="338" height="24" fill="#0d6f6c"/>
+<text x="374" y="254" fill="#dbe3f2" font-size="11">U:---  constraint-theme   Python</text>
+</svg>

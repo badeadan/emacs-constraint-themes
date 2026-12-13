@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Constraint Theme Tuner</title>
+  <meta name="description" content="Generate contrast-checked Emacs themes from a background color and a few controls. Runs entirely in your browser.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <style id="theme-vars"></style>
+  <style>
+    .toolbar { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 10px; }
+    .bgrow { display: grid; grid-template-columns: 56px 1fr; gap: 8px; }
+    .bgrow input[type=text] { padding: 8px 10px; border: 1px solid #d1d5db; border-radius: 8px; font: 14px ui-monospace, monospace; }
+    .controls { display: grid; gap: 14px; }
+    .intro { color: #6b7280; font-size: 14px; margin: 0 0 12px; }
+    .theme-name { margin: 0 0 8px; }
+    .foot { color: #6b7280; font-size: 13px; margin-top: 24px; }
+    .foot a { color: inherit; }
+    .hist-row { display: flex; gap: 6px; margin: 0 0 6px; }
+    .hist-row .hbtn { flex: 1; }
+    @media (max-width: 900px) { .app { grid-template-columns: 1fr; } .panel { border-right: 0; border-bottom: 1px solid #e5e7eb; } }
+  </style>
+</head>
+<body>
+  <div id="tip"></div>
+  <div class="app">
+    <aside class="panel">
+      <h1>Constraint Theme Tuner</h1>
+      <p class="theme-name"><code id="theme-name"></code></p>
+      <p class="intro">Pick a background, shape the palette with a few controls, and every color is checked for contrast. Everything runs in your browser; nothing is uploaded.</p>
+      <div class="message" id="message">Ready.</div>
+      <div id="notes"></div>
+      <div class="controls">
+        <div class="slider" data-help-key="bg">
+          <div class="slider-head"><span class="lbl">Background</span><span class="value"><output id="bg-out"></output></span></div>
+          <div class="bgrow">
+            <input type="color" id="bg-picker" class="bgpick" aria-label="Background color">
+            <input type="text" id="bg-text" maxlength="7" spellcheck="false" aria-label="Background hex">
+          </div>
+          <div class="presets" id="presets" style="margin-top:8px"></div>
+        </div>
+        <div id="sliders" class="controls"></div>
+        <label class="slider" data-help-key="seed">
+          <div class="slider-head"><span class="lbl">Seed</span></div>
+          <input type="number" class="seed" id="seed" min="0" max="10000000" step="1">
+        </label>
+      </div>
+      <div class="toolbar">
+        <button class="primary" id="randomize" data-help="New seed, with nearby hue, spread and depth settings. The previous theme goes to the history. Contrast is still enforced.">Randomize</button>
+        <button class="secondary" id="pin" data-help="Add the current theme to the history.">Pin</button>
+        <button class="secondary" id="reset" data-help="Back to the default settings.">Reset</button>
+      </div>
+      <div class="toolbar">
+        <button class="accent" id="download" data-help="Download the theme as a file named after it, ready for custom-theme-load-path.">Download .el</button>
+        <button class="secondary" id="copy" data-help="Copy the theme source to the clipboard.">Copy theme</button>
+        <button class="secondary" id="share" data-help="Copy a link that reproduces these settings.">Copy link</button>
+      </div>
+      <p class="foot">To use it: save the file as <code id="file-name"></code> in a directory on <code>custom-theme-load-path</code>, then <code id="load-form"></code>.
+        The project README explains each control.</p>
+      <div id="history"></div>
+    </aside>
+    <main class="preview">
+      <div class="swatches" id="swatches"></div>
+      <div id="preview"></div>
+      <textarea readonly id="elisp" aria-label="Theme source"></textarea>
+    </main>
+  </div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

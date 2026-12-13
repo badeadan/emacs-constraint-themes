@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="194" viewBox="0 0 560 194" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">
+<rect width="560" height="194" rx="8" fill="#14213d" stroke="#737b8c" stroke-opacity=".5"/>
+<text x="14" y="24" fill="#d1d9e8" font-weight="bold">Hue spread on navy, other controls fixed</text>
+<text x="226.0" y="46" fill="#8f9aae" font-size="9" text-anchor="middle">keyword</text>
+<text x="284.0" y="46" fill="#8f9aae" font-size="9" text-anchor="middle">function</text>
+<text x="342.0" y="46" fill="#8f9aae" font-size="9" text-anchor="middle">type</text>
+<text x="400.0" y="46" fill="#8f9aae" font-size="9" text-anchor="middle">string</text>
+<text x="458.0" y="46" fill="#8f9aae" font-size="9" text-anchor="middle">constant</text>
+<text x="516.0" y="46" fill="#8f9aae" font-size="9" text-anchor="middle">number</text>
+<text x="14" y="75" fill="#8f9aae">hue spread 0</text>
+<rect x="200" y="58" width="52" height="26" rx="4" fill="#81b97d" stroke="#737b8c" stroke-opacity=".35"/>
+<rect x="258" y="58" width="52" height="26" rx="4" fill="#a0be84" stroke="#737b8c" stroke-opacity=".35"/>
+<rect x="316" y="58" width="52" height="26" rx="4" fill="#85a587" stroke="#737b8c" stroke-opacity=".35"/>
+<rect x="374" y="58" width="52" height="26" rx="4" fill="#80bea8" stroke="#737b8c" stroke-opacity=".35"/>
+<rect x="432" y="58" width="52" height="26" rx="4" fill="#649b85" stroke="#737b8c" stroke-opacity=".35"/>
+<rect x="490" y="58" width="52" height="26" rx="4" fill="#86c0a8" stroke="#737b8c" stroke-opacity=".35"/>
+<text x="14" y="109" fill="#8f9aae">hue spread 35</text>
+<rect x="200" y="92" width="52" height="26" rx="4" fill="#81b97d" stroke="#737b8c" stroke-opacity=".35"/>
+<rect x="258" y="92" width="52" height="26" rx="4" fill="#bab675" stroke="#737b8c" stroke-opacity=".35"/>
+<rect x="316" y="92" width="52" height="26" rx="4" fill="#8ba482" stroke="#737b8c" stroke-opacity=".35"/>
+<rect x="374" y="92" width="52" height="26" rx="4" fill="#7abacd" stroke="#737b8c" stroke-opacity=".35"/>
+<rect x="432" y="92" width="52" height="26" rx="4" fill="#5b9b94" stroke="#737b8c" stroke-opacity=".35"/>
+<rect x="490" y="92" width="52" height="26" rx="4" fill="#7dc0b8" stroke="#737b8c" stroke-opacity=".35"/>
+<text x="14" y="143" fill="#8f9aae">hue spread 70</text>
+<rect x="200" y="126" width="52" height="26" rx="4" fill="#81b97d" stroke="#737b8c" stroke-opacity=".35"/>
+<rect x="258" y="126" width="52" height="26" rx="4" fill="#cfad72" stroke="#737b8c" stroke-opacity=".35"/>
+<rect x="316" y="126" width="52" height="26" rx="4" fill="#92a27d" stroke="#737b8c" stroke-opacity=".35"/>
+<rect x="374" y="126" width="52" height="26" rx="4" fill="#9caddc" stroke="#737b8c" stroke-opacity=".35"/>
+<rect x="432" y="126" width="52" height="26" rx="4" fill="#599aa2" stroke="#737b8c" stroke-opacity=".35"/>
+<rect x="490" y="126" width="52" height="26" rx="4" fill="#7abfc7" stroke="#737b8c" stroke-opacity=".35"/>
+<text x="14" y="177" fill="#8f9aae">hue spread 100</text>
+<rect x="200" y="160" width="52" height="26" rx="4" fill="#81b97d" stroke="#737b8c" stroke-opacity=".35"/>
+<rect x="258" y="160" width="52" height="26" rx="4" fill="#dca67a" stroke="#737b8c" stroke-opacity=".35"/>
+<rect x="316" y="160" width="52" height="26" rx="4" fill="#97a17a" stroke="#737b8c" stroke-opacity=".35"/>
+<rect x="374" y="160" width="52" height="26" rx="4" fill="#bda2d0" stroke="#737b8c" stroke-opacity=".35"/>
+<rect x="432" y="160" width="52" height="26" rx="4" fill="#5e97ac" stroke="#737b8c" stroke-opacity=".35"/>
+<rect x="490" y="160" width="52" height="26" rx="4" fill="#7fbcd2" stroke="#737b8c" stroke-opacity=".35"/>
+</svg>
